@@ -54,7 +54,6 @@ print(f"Array time: {time.time() - array_start} ")
 array_result = my_array1 + my_arrary2
 print(array_result)
 
-
 print("#" * 50)
 
 ## bytes 
